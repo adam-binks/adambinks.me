@@ -1,0 +1,181 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: #fff;
+  color: #222;
+  font-family: "Work Sans";
+  line-height: 1.7;
+}
+
+a {
+  color: #cf4d15;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+hr {
+  margin: 1rem 0;
+  border: 0;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.container {
+  max-width: 750px;
+  margin-inline: auto;
+  padding-inline: 15px;
+}
+
+/* Header */
+
+nav {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 3rem;
+  white-space: nowrap;
+}
+
+.name {
+  padding: 0.3125rem 0;
+  color: #222;
+  font-size: 2rem;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.links > * {
+  padding: 0.5rem 0;
+}
+
+.links span {
+  margin: 0 0.25rem;
+}
+
+@media (min-width: 576px) {
+  nav {
+    flex-direction: row;
+  }
+
+  .name {
+    margin-right: auto;
+  }
+
+  .links a {
+    padding: 0.5rem;
+  }
+}
+
+/* Content */
+
+h1,
+h3 {
+  margin: 1rem 0 0.6rem;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 1.8rem;
+}
+
+h3 {
+  font-size: 1.4rem;
+}
+
+p {
+  margin: 0 0 0.6rem;
+}
+
+.avatar {
+  display: block;
+  width: 200px;
+  height: 200px;
+  margin: 1rem auto;
+  border-radius: 50%;
+}
+
+@media (min-width: 641px) {
+  .avatar {
+    float: right;
+    margin: -8px 0 0 16px;
+  }
+}
+
+/* Mailing list */
+
+footer {
+  margin-bottom: 3rem;
+  font-size: small;
+  text-align: center;
+}
+
+form {
+  padding-block: 10px;
+}
+
+form p {
+  margin-bottom: 1rem;
+}
+
+input {
+  height: 32px;
+  margin: 0;
+  border-radius: 3px;
+  font-family: inherit;
+}
+
+input[type="email"] {
+  width: 350px;
+  padding: 0 0.4em;
+  border: 1px solid #abb0b2;
+  background: #fff;
+  color: #343434;
+  font-size: 15px;
+  vertical-align: top;
+}
+
+input[type="submit"] {
+  padding: 0 18px;
+  border: none;
+  background: #aaa;
+  color: #fff;
+  cursor: pointer;
+  font-size: 13px;
+  letter-spacing: 0.03em;
+  line-height: 32px;
+  transition: all 0.23s ease-in-out;
+}
+
+input[type="submit"]:hover {
+  background: #777;
+}
+
+/* Hidden from people; bots that fill it in are rejected by Mailchimp */
+.honeypot {
+  position: absolute;
+  left: -5000px;
+}
+
+@media (max-width: 768px) {
+  input[type="email"],
+  input[type="submit"] {
+    width: 100%;
+  }
+
+  input[type="email"] {
+    margin-bottom: 5px;
+  }
+}
